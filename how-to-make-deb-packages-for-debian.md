@@ -1,0 +1,1 @@
+see the page : https://wiki.debian.org/HowToPackageForDebian
