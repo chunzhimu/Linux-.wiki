@@ -1,1 +1,1 @@
-[[Installing software]]
+[[Installing software|Installing software]]
