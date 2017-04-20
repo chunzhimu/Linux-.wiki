@@ -1,2 +1,2 @@
-[[timing constraints|timing constraints]]\
+[[Timing constraints|Timing constraints]]\
 [[Basic knowledge|Basic knowledge]]
